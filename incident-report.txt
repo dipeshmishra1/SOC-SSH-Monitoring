@@ -1,0 +1,36 @@
+SOC INCIDENT INVESTIGATION REPORT
+
+Project: SSH Authentication Monitoring
+Analyst: SOC Analyst Trainee
+Hostname: shadow
+
+1. INCIDENT SUMMARY
+SSH authentication logs were analyzed using Splunk.
+
+2. LOG ANALYSIS
+Failed Login Attempts: 16
+Successful Login Attempts: 7
+
+3. SOURCE IP INVESTIGATION
+Source IP: 127.0.0.1
+External IPs: None observed
+
+4. FINDINGS
+All observed authentication attempts originated
+from localhost (127.0.0.1).
+
+5. SECURITY ASSESSMENT
+No external attacker was identified in the
+available evidence.
+Brute-force activity is not confirmed.
+
+6. RECOMMENDATIONS
+- Continue monitoring SSH authentication logs.
+- Investigate repeated failed login attempts.
+- Restrict SSH access where appropriate.
+- Review authentication activity regularly.
+
+7. CONCLUSION
+The available logs show 16 failed and 7 successful
+SSH authentication events from localhost.
+Further monitoring is recommended.
